@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "pytorchdoctor"
+version = "0.1.0"
+description = "AI-powered agentic debugging and visualization tool for PyTorch training loops"
+authors = [{name = "Jattin Shah", email = "jattinshahgli@gmail.com"}]
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+keywords = ["pytorch", "machine-learning", "debugging", "ai-agent", "mlops", "visualization"]
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "streamlit>=1.35.0",
+    "plotly>=5.20.0",
+    "numpy>=1.24.0",
+    "anthropic>=0.25.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0", "pytest-cov>=4.1.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
