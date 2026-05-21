@@ -1,0 +1,106 @@
+{
+  "steps": [
+    {
+      "step": 0,
+      "epoch": 0,
+      "loss": 325460.875,
+      "grad_norm": 28365.462601,
+      "grad_max": 4429.091797,
+      "memory_mb": 0.94,
+      "dead_neuron_pct": 50.89,
+      "layer_grad_norms": {
+        "net.1.weight": 13784.219727,
+        "net.1.bias": 597.142334,
+        "net.3.weight": 17301.193359,
+        "net.3.bias": 12.764585,
+        "net.5.weight": 17745.611328,
+        "net.5.bias": 0.365772
+      },
+      "timestamp": 1779322144.8816128
+    },
+    {
+      "step": 1,
+      "epoch": 0,
+      "loss": 100057096192.0,
+      "grad_norm": 113908154.687259,
+      "grad_max": 34654608.0,
+      "memory_mb": 0.94,
+      "dead_neuron_pct": 56.44,
+      "layer_grad_norms": {
+        "net.1.weight": 44980808.0,
+        "net.1.bias": 2985481.5,
+        "net.3.weight": 59036596.0,
+        "net.3.bias": 1474.658325,
+        "net.5.weight": 86357176.0,
+        "net.5.bias": 0.957597
+      },
+      "timestamp": 1779322144.9193723
+    },
+    {
+      "step": 2,
+      "epoch": 0,
+      "loss": 7.617464660865843e+16,
+      "grad_norm": 2125143878864.8984,
+      "grad_max": 719179284480.0,
+      "memory_mb": 0.94,
+      "dead_neuron_pct": 89.08,
+      "layer_grad_norms": {
+        "net.1.weight": 934071042048.0,
+        "net.1.bias": 52472258560.0,
+        "net.3.weight": 1898357587968.0,
+        "net.3.bias": 1013617.5625,
+        "net.5.weight": 192958349312.0,
+        "net.5.bias": 1.003655
+      },
+      "timestamp": 1779322144.9535215
+    },
+    {
+      "step": 3,
+      "epoch": 0,
+      "loss": 6.375109859021045e+21,
+      "grad_norm": 5.310099517435154e+16,
+      "grad_max": 3.220755173081088e+16,
+      "memory_mb": 0.94,
+      "dead_neuron_pct": 93.23,
+      "layer_grad_norms": {
+        "net.1.weight": 81113326288896.0,
+        "net.1.bias": 4733297754112.0,
+        "net.3.weight": 5.310002071024435e+16,
+        "net.3.bias": 23817792.0,
+        "net.5.weight": 311267252240384.0,
+        "net.5.bias": 0.960906
+      },
+      "timestamp": 1779322144.9895043
+    },
+    {
+      "step": 4,
+      "epoch": 0,
+      "loss": 4.428458240448871e+31,
+      "grad_norm": Infinity,
+      "grad_max": 4.227944652458291e+22,
+      "memory_mb": 0.94,
+      "dead_neuron_pct": 86.4,
+      "layer_grad_norms": {
+        "net.1.weight": Infinity,
+        "net.1.bias": Infinity,
+        "net.3.weight": Infinity,
+        "net.3.bias": 358135922688.0,
+        "net.5.weight": Infinity,
+        "net.5.bias": 0.994369
+      },
+      "timestamp": 1779322145.0267959
+    },
+    {
+      "step": 5,
+      "epoch": 0,
+      "loss": NaN,
+      "grad_norm": 0.0,
+      "grad_max": 0.0,
+      "memory_mb": 0.94,
+      "dead_neuron_pct": 94.07,
+      "layer_grad_norms": {},
+      "timestamp": 1779322145.0613317
+    }
+  ],
+  "updated_at": 1779322145.0615208
+}
